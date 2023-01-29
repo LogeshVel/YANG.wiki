@@ -10,7 +10,7 @@ A module defines a single data model. However, a module can reference definition
 
 ## Standard model
 
-```Standard model are those developed to be used on any vendor devices.```
+```Standard model are those developed to be used on any vendor devices.``` Openconfig, ietf are someones who creates the standard model,
 
 The below is the yang model for the network device interfaces developed by the ietf groups(standard model) using the yang language.
 
@@ -29,7 +29,44 @@ In this [Github page](https://github.com/YangModels/yang), the standard and nati
 
 # pyang
 
+In order to make sense out of the yang files(show above) we need to know the yang language but that is primarily required for those who develop those data models but for those whose uses that we can use some libraries to make sense out of it.
 
+For that we will be using the ```pyang``` - python lib.
+
+![image](https://user-images.githubusercontent.com/69865283/215321749-4f27979b-4770-4d15-9e15-26bb318ff727.png)
+
+[Reference](https://aristanetworks.github.io/openmgmt/examples/pyang/)
+
+
+# NETCONF
+
+![image](https://user-images.githubusercontent.com/69865283/215322014-84f4bac5-3eea-4c8d-9c91-1847b1e30e9e.png)
+
+![image](https://user-images.githubusercontent.com/69865283/215322051-e986d6a3-e90d-453c-a711-b5e1f2ee9296.png)
+
+![image](https://user-images.githubusercontent.com/69865283/215322064-3aedb41b-ebcb-444b-85f8-46b5fde13016.png)
+
+![image](https://user-images.githubusercontent.com/69865283/215322075-e073149d-939e-4e82-9633-f17d2969c49b.png)
+
+![image](https://user-images.githubusercontent.com/69865283/215322086-c1364797-e8af-4178-a88d-4b9df20c1d5e.png)
+
+![image](https://user-images.githubusercontent.com/69865283/215322106-a97acef1-ddfd-46dd-a9f6-3da6609add28.png)
+
+![image](https://user-images.githubusercontent.com/69865283/215322120-2631d402-ed50-43bb-8638-9343f62cc162.png)
+
+![image](https://user-images.githubusercontent.com/69865283/215322127-ab8075e5-960f-4cae-a57d-04a07b5f54f3.png)
+
+![image](https://user-images.githubusercontent.com/69865283/215322135-b2bd8ac2-f80e-4aeb-84fb-49ce7de609f6.png)
+
+![image](https://user-images.githubusercontent.com/69865283/215322141-05320d04-62e0-4a74-8db3-73ef3675908c.png)
+
+![image](https://user-images.githubusercontent.com/69865283/215322149-f05f0631-7189-47e4-9332-961af8536577.png)
+
+![image](https://user-images.githubusercontent.com/69865283/215322181-4abef694-4279-4d95-a631-60cfbefce2ec.png)
+
+```We can use ncclient(python lib) for the NETCONF```
+
+# RESTCONF
 
 
 # Device Programmability
