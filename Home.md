@@ -99,6 +99,7 @@ RESTCONF gives us a RESTful HTTP interface that we can use to query and configur
 ![image](https://user-images.githubusercontent.com/69865283/215322435-2789d048-6ce7-461e-bb6e-bc74585235f9.png)
 
 
+![image](https://user-images.githubusercontent.com/69865283/215322907-af6a1690-9745-4f9d-970b-24df3db92978.png)
 
 
 
