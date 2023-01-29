@@ -40,6 +40,12 @@ For that we will be using the ```pyang``` - python lib.
 
 # NETCONF
 
+```
+SSH XML port 830
+```
+
+[Cisco ref](https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/prog/configuration/168/b_168_programmability_cg/NETCONG_YANG.pdf)
+
 ![image](https://user-images.githubusercontent.com/69865283/215322014-84f4bac5-3eea-4c8d-9c91-1847b1e30e9e.png)
 
 ![image](https://user-images.githubusercontent.com/69865283/215322051-e986d6a3-e90d-453c-a711-b5e1f2ee9296.png)
@@ -67,6 +73,34 @@ For that we will be using the ```pyang``` - python lib.
 ```We can use ncclient(python lib) for the NETCONF```
 
 # RESTCONF
+
+```
+HTTPS XML/JSON port 443
+```
+
+![image](https://user-images.githubusercontent.com/69865283/215322497-69e86668-52ef-475a-bca3-a3bd6659c168.png)
+
+[Cisco ref](https://www.cisco.com/c/en/us/td/docs/ios-xml/ios/prog/configuration/168/b_168_programmability_cg/RESTCONF.pdf)
+
+The HTTPS-based RESTCONF protocol (RFC 8040), is a stateless protocol that uses secure HTTP methods to provide CREATE, READ, UPDATE, and DELETE (CRUD) operations on a conceptual datastore containing YANG-defined data, which is compatible with a server that implements NETCONF datastores.
+
+** From a capabilities standpoint, NETCONF and RESTCONF are similar. They both allow administrators to query information or modify settings using a client-server model.**
+
+RESTCONF is different in a few key ways:
+
+- RESTCONF is an HTTP-based protocol
+
+- While NETCONF uses XML encoding only, RESTCONF supports both JSON and XML
+
+- RESTCONF does not have a 'lock' concept like NETCONF does
+
+RESTCONF gives us a RESTful HTTP interface that we can use to query and configure devices with NETCONF configuration datastores.
+
+![image](https://user-images.githubusercontent.com/69865283/215322435-2789d048-6ce7-461e-bb6e-bc74585235f9.png)
+
+
+
+
 
 
 # Device Programmability
