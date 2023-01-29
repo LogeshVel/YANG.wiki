@@ -101,6 +101,9 @@ RESTCONF gives us a RESTful HTTP interface that we can use to query and configur
 
 ![image](https://user-images.githubusercontent.com/69865283/215322907-af6a1690-9745-4f9d-970b-24df3db92978.png)
 
+**NETCONF, RESTCONF, gNMI are the transport protocols(how we actually communicate with the device) to achieve our goal**
+
+
 # YANG Suite
 
 **Cisco YANG Suite provides a set of tools and plugins to learn, test, and adopt YANG programmable interfaces such as NETCONF, RESTCONF, gNMI and more.**
