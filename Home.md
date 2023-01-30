@@ -1,5 +1,10 @@
 **Model Driven Programmability**
 
+![image](https://user-images.githubusercontent.com/69865283/215519498-81b2a927-f7b6-4a03-9390-6502592c5c54.png)
+
+![image](https://user-images.githubusercontent.com/69865283/215519610-668542c1-40e7-4846-b864-0ab5ef21ccc2.png)
+
+
 # YANG
 
 YANG is a **data modeling language**. The YANG model defines a hierarchical data structure, which can be used for operations based on network configuration management protocols (such as NETCONF/RESTCONF). The operations include configuration, status data, remote procedure calls (RPCs), and notifications.
@@ -7,6 +12,11 @@ YANG is a **data modeling language**. The YANG model defines a hierarchical data
 A module defines a single data model. However, a module can reference definitions in other modules and submodules by using the import statement to import external modules or the include statement to include one or more submodules. Additionally, a module can augment another data model by using the augment statement to define the placement of the new nodes in the data model hierarchy and the when statement to define the conditions under which the new nodes are valid. A module uses the feature statement to specify parts of a module that are conditional and the deviation statement to specify where the device’s implementation might deviate from the original definition.
 
 ![image](https://user-images.githubusercontent.com/69865283/215320645-1f017697-5292-4d9c-a6b1-579514243650.png)
+
+![image](https://user-images.githubusercontent.com/69865283/215519854-814e305f-f99c-44d7-862d-f46b869511c4.png)
+
+![image](https://user-images.githubusercontent.com/69865283/215520032-fb83756c-6e60-4bac-bc05-bd685b324f47.png)
+
 
 ## Standard model
 
